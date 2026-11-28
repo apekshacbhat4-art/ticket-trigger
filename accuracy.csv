@@ -1,0 +1,21 @@
+id,complaint,predicted_equipment,expected_equipment,equipment_correct,predicted_urgency,expected_urgency,urgency_correct,predicted_hospital,expected_hospital,hospital_correct
+1,The MRI machine at Nitte Hospital has stopped working completely,MRI machine,MRI machine,True,high,high,True,Nitte Hospital,Nitte Hospital,True
+2,The ventilator at City Hospital is not powering on,ventilator,ventilator,True,high,high,True,City Hospital,City Hospital,True
+3,The wheelchair at Sunrise Hospital has a loose handle,wheelchair,wheelchair,True,low,low,True,Sunrise Hospital,Sunrise Hospital,True
+4,The thermometer has a cracked screen but still works,thermometer,thermometer,True,medium,medium,True,,,True
+5,The CT scanner at Metro Hospital is malfunctioning,CT scanner,CT scanner,True,high,high,True,Metro Hospital,Metro Hospital,True
+6,The infusion pump at City Hospital has an intermittent error,infusion pump,infusion pump,True,medium,medium,True,City Hospital,City Hospital,True
+7,The ECG machine at Sunrise Hospital has stopped working,ECG machine,ECG machine,True,high,high,True,Sunrise Hospital,Sunrise Hospital,True
+8,The hospital bed at Green Hospital has a broken side rail,hospital bed,hospital bed,True,medium,medium,True,Green Hospital,Green Hospital,True
+9,The oxygen concentrator at Nitte Hospital has stopped working,oxygen concentrator,oxygen concentrator,True,high,high,True,Nitte Hospital,Nitte Hospital,True
+10,The printer at City Hospital has a paper jam,printer,printer,True,low,low,True,City Hospital,City Hospital,True
+11,The X-ray machine at Metro Hospital is producing blurry images,X-ray machine,X-ray machine,True,medium,medium,True,Metro Hospital,Metro Hospital,True
+12,The defibrillator at Sunrise Hospital is not functioning,defibrillator,defibrillator,True,high,high,True,Sunrise Hospital,Sunrise Hospital,True
+13,The monitor at Green Hospital has a flickering display,monitor,monitor,True,medium,medium,True,Green Hospital,Green Hospital,True
+14,The suction machine at City Hospital has lost suction,suction machine,suction machine,True,high,high,True,City Hospital,City Hospital,True
+15,The weighing scale at Nitte Hospital has an inaccurate reading,weighing scale,weighing scale,True,low,low,True,Nitte Hospital,Nitte Hospital,True
+16,The autoclave at Metro Hospital is not heating properly,autoclave,autoclave,True,medium,medium,True,Metro Hospital,Metro Hospital,True
+17,The pulse oximeter at Sunrise Hospital has a damaged cable,pulse oximeter,pulse oximeter,True,medium,medium,True,Sunrise Hospital,Sunrise Hospital,True
+18,The infusion pump has a minor display issue,infusion pump,infusion pump,True,low,low,True,,,True
+19,The operating table at Green Hospital cannot be adjusted,operating table,operating table,True,high,high,True,Green Hospital,Green Hospital,True
+20,The laboratory centrifuge at City Hospital is making unusual noise,centrifuge,centrifuge,True,medium,medium,True,City Hospital,City Hospital,True

@@ -1,0 +1,21 @@
+id,complaint,expected_equipment,expected_urgency,expected_hospital
+1,The MRI machine at Nitte Hospital has stopped working completely,MRI machine,high,Nitte Hospital
+2,The ventilator at City Hospital is not powering on,ventilator,high,City Hospital
+3,The wheelchair at Sunrise Hospital has a loose handle,wheelchair,low,Sunrise Hospital
+4,The thermometer has a cracked screen but still works,thermometer,medium,
+5,The CT scanner at Metro Hospital is malfunctioning,CT scanner,high,Metro Hospital
+6,The infusion pump at City Hospital has an intermittent error,infusion pump,medium,City Hospital
+7,The ECG machine at Sunrise Hospital has stopped working,ECG machine,high,Sunrise Hospital
+8,The hospital bed at Green Hospital has a broken side rail,hospital bed,medium,Green Hospital
+9,The oxygen concentrator at Nitte Hospital has stopped working,oxygen concentrator,high,Nitte Hospital
+10,The printer at City Hospital has a paper jam,printer,low,City Hospital
+11,The X-ray machine at Metro Hospital is producing blurry images,X-ray machine,medium,Metro Hospital
+12,The defibrillator at Sunrise Hospital is not functioning,defibrillator,high,Sunrise Hospital
+13,The monitor at Green Hospital has a flickering display,monitor,medium,Green Hospital
+14,The suction machine at City Hospital has lost suction,suction machine,high,City Hospital
+15,The weighing scale at Nitte Hospital has an inaccurate reading,weighing scale,low,Nitte Hospital
+16,The autoclave at Metro Hospital is not heating properly,autoclave,medium,Metro Hospital
+17,The pulse oximeter at Sunrise Hospital has a damaged cable,pulse oximeter,medium,Sunrise Hospital
+18,The infusion pump has a minor display issue,infusion pump,low,
+19,The operating table at Green Hospital cannot be adjusted,operating table,high,Green Hospital
+20,The laboratory centrifuge at City Hospital is making unusual noise,centrifuge,medium,City Hospital
